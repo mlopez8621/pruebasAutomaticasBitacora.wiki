@@ -1,7 +1,18 @@
-Integrantes Grupo Beta-Tester
+# Equipo Beta-Tester
 
-Cristian Martinez Bedoya, c.martinezb1@uniandes.edu.co, 201818747 <br>
-Michel Leonardo Lopez Avendaño, ml.lopeza@uniandes.edu.co,  201819401 <br>
-Steven Alexander Erira Fierro, sa.erira@uniandes.edu.co, 201728574 <br>
+## Integrantes
+
+- Cristian Martinez Bedoya
+    - **Código**: *201818747*
+    - **Correo**: c.martinezb1@uniandes.edu.co
+- Michel Leonardo Lopez Avendaño
+    - **Código**: *201819401*
+    - **Correo**: ml.lopeza@uniandes.edu.co
+- Steven Alexander Erira Fierro, 201728574
+    - **Código**: *201728574*
+    - Correo: sa.erira@uniandes.edu.co
+- Miller Andrés Trujillo Achury
+    - **Código**: *201517402*
+    - **Correo**: ma.trujillo10@uniandes.edu.co
 
 
