@@ -10,7 +10,7 @@
     - **Correo**: ml.lopeza@uniandes.edu.co
 - Steven Alexander Erira Fierro, 201728574
     - **Código**: *201728574*
-    - Correo: sa.erira@uniandes.edu.co
+    - **Correo**: sa.erira@uniandes.edu.co
 - Miller Andrés Trujillo Achury
     - **Código**: *201517402*
     - **Correo**: ma.trujillo10@uniandes.edu.co
