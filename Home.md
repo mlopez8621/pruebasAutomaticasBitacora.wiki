@@ -19,7 +19,7 @@
 
 ### Web
 
-- [Prestashop](https://github.com/PrestaShop/PrestaShop.git)
+- [Prestashop](https://github.com/PrestaShop/PrestaShop.git): 
 PrestaShop es un e-commerce Open source, que provee muchas funcionalidades para la creación de una tienda online. Está escrito en PHP y es altamente personalizable, soporta muchos servicios de pago, está traducido en muchos lenguajes y su diseño es responsivo.
 
 ### Móviles
