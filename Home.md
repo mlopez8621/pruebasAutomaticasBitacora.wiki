@@ -8,7 +8,7 @@
 - Michel Leonardo Lopez Avendaño
     - **Código**: *201819401*
     - **Correo**: ml.lopeza@uniandes.edu.co
-- Steven Alexander Erira Fierro, 201728574
+- Steven Alexander Erira Fierro
     - **Código**: *201728574*
     - **Correo**: sa.erira@uniandes.edu.co
 - Miller Andrés Trujillo Achury
