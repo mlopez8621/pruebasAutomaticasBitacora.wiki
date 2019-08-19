@@ -15,4 +15,13 @@
     - **Código**: *201517402*
     - **Correo**: ma.trujillo10@uniandes.edu.co
 
+## Aplicaciones bajo pruebas
+
+### Web
+
+- [Prestashop](https://github.com/PrestaShop/PrestaShop.git)
+
+### Móviles
+
+- [Wikipedia ios](https://github.com/wikimedia/wikipedia-ios)
 
