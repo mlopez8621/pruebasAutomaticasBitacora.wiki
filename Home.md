@@ -24,8 +24,9 @@ PrestaShop es un e-commerce Open source, que provee muchas funcionalidades para 
 
 La instalación se hizo con un contenedor que se encuentra disponible en docker hub: 
 
-![Instalación del contenedor PrestaShop y Mysql]
-(https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/prestashop-docker.png)
+![Instalación del contenedor PrestaShop y Mysql](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/prestashop-docker.png)
+
+
 ![](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/prestashop-install.png)
 ![Esta es una prueba inicial realizada con Lighthouse](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/PrestaShop-Lighthouse.png)
 
