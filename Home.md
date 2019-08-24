@@ -15,12 +15,9 @@
     - **Código**: *201517402*
     - **Correo**: ma.trujillo10@uniandes.edu.co
 
-## Semana 1
 ## Aplicaciones bajo pruebas
 
-### Web
-
-- [Prestashop](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Prestashop)
+## [Prestashop](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Prestashop)
 
 La instalación se hizo con un contenedor que se encuentra disponible en docker hub: 
 
@@ -30,8 +27,10 @@ La instalación se hizo con un contenedor que se encuentra disponible en docker 
 
 ![Esta es una prueba inicial realizada con Lighthouse](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/PrestaShop-Lighthouse.png)
 
-### Móviles
+## [Wikipedia ios](https://github.com/wikimedia/wikipedia-ios)
 
-- [Wikipedia ios](https://github.com/wikimedia/wikipedia-ios)
-- [K-9 Mail](https://github.com/k9mail/k-9)
+
+## [K-9 Mail](https://github.com/k9mail/k-9)
+
+
 
