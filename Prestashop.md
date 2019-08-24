@@ -69,4 +69,6 @@ Sin presupuesto.
 
 # Tipos y niveles de pruebas a realizar
 
+- Pruebas unitarias
+- Pruebas E2E
 
