@@ -12,6 +12,11 @@ K-9 admite IMAP IDLE para mensajes push. También le da al usuario un control de
 
 </div>
 
+![Imagen 1][1]  ![Imagen 2][2]
+
+ [1]: https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/K-9%20Mail1.png?raw=true
+ [2]: https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/K-9%20Mail2.png?raw=true "scaphandre"
+
 <div style="text-align:center">
 <img src="https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/K-9%20Mail1.png?raw=true" alt="K-9 Mail"/>
 </div>
