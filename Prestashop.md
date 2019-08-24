@@ -70,5 +70,11 @@ Sin presupuesto.
 # Tipos y niveles de pruebas a realizar
 
 - Pruebas unitarias
+    - Unidad
 - Pruebas E2E
-
+    - Sistema
+    - Aceptación
+- Pruebas de carga
+    - Sistema
+    - Aceptación
+- 
