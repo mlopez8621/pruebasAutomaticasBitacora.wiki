@@ -29,6 +29,9 @@ La instalación se hizo con un contenedor que se encuentra disponible en docker 
 
 ## [Wikipedia ios](https://github.com/wikimedia/wikipedia-ios)
 
+Se descargó el repositorio y haciendo uso de Xcode se ejecutó la aplicación en un iPhone Xs Max emulado.
+
+![Página inicial de Wikipedia para iOs](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/wikipedia-running.png)
 
 ## [K-9 Mail](https://github.com/k9mail/k-9)
 
