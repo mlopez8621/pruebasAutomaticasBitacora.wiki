@@ -80,7 +80,7 @@ Cada uno LocalStoretiene un separado LockableDatabaseque controla el acceso a un
 </div>
 
 <div style="text-align:center">
-<img src="" alt="K-9 Mail"/>
+![K-9 Mail](https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/K-9-Architecture.jpg)
 </div>
 
 # Contexto de ejecución del proceso de pruebas
@@ -152,4 +152,3 @@ Sin presupuesto.
 - Pruebas de carga
     - Sistema
     - Aceptación
-- 
