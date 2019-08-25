@@ -91,8 +91,8 @@ La dedicación de horas por persona para esta aplicación esta distribuida cómo
 
 |      Persona      | Horas |
 |:-----------------:|:-----:|
-|    Michel López   |   2H  |
-|    Steven Erira   |   2H  |
+|    Michel López   |   4H  |
+|    Steven Erira   |   4H  |
 |       Total       |   8H  |
 
 ## Horas máquina
