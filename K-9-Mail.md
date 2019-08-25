@@ -62,10 +62,9 @@ Ahora bien, el equipo cuenta con tan solo 2 máquinas, donde se espera que cada 
 
 ## Herramientas a usar
 
-- Cypress
-- Google Lighthouse
-- JMeter
 - Pruebas de unidad ya escritas en los repositorios
+- 
+
 
 ## Dinero disponible
 
