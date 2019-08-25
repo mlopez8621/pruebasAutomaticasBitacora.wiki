@@ -35,5 +35,9 @@ Se descargó el repositorio y haciendo uso de Xcode se ejecutó la aplicación e
 
 ## [K-9 Mail](https://github.com/k9mail/k-9)
 
+Se descargó el repositorio y haciendo uso de Android Studio se ejecutó la aplicación en un celular samsung SM-A600GN.
+
+![Bandeja de entrada de correos](https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/K-9%20Mail%20Instalado.jpeg)
+
 
 
