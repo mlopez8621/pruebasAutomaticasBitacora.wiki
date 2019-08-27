@@ -1,5 +1,5 @@
 # Sprint 1
 ## Micro Sprint 1
-* **[Habitica, 18/08/2019]** Definición de las aplicaciones.
+* **[Inicio, 18/08/2019]** Definición de las aplicaciones.
 ## Micro Sprint 2
-* **[Habitica, 24/08/2019]** Definición de la arquitectura de la aplicaciones escogidas. Definición de la arquitectura de la aplicación de pruebas.
+* **[Definición, 24/08/2019]** Definición de la arquitectura de la aplicaciones escogidas. Definición de la arquitectura de la aplicación de pruebas.
