@@ -4,5 +4,9 @@
 # Arquitectura
 * [Arquitectura](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Arquitectura)
 # Sprint 1
+## Aplicaciones
+* https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/K-9-Mail-(Android)
+* https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Prestashop-(Web)
+* https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs)
 # Sprint 2
 # Sprint 3
