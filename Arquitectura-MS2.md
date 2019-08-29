@@ -15,13 +15,3 @@ En cuanto al despliegue, se decidió utilizar un cluster de servidores de automa
 ### Diagrama de despliegue
 
 ![Diagrama de despliegue](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/miso4208-despliegue.png)
-
-# Arquitectura MS3
-
-# Descripción
-
-### Diagrama de componentes
-
-## Despliegue
-
-### Diagrama de despliegue
