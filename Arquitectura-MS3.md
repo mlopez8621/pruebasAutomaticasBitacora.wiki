@@ -1,7 +1,9 @@
-# Descripción
+# Arquitectura propuesta en el MS2
 
-## Diagrama de componentes
+## Descripción
 
-# Despliegue
+### Diagrama de componentes
 
-## Diagrama de despliegue
+## Despliegue
+
+### Diagrama de despliegue
