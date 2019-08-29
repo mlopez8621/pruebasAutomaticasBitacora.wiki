@@ -11,3 +11,5 @@ El patrón pipeline propuesto en el micro-sprint pasado generaba dependencias in
 ## Despliegue
 
 ### Diagrama de despliegue
+
+![Diagrama de despliegue](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/despliegue.png)
