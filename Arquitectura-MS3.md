@@ -1,4 +1,4 @@
-# Arquitectura propuesta en el MS2
+# Arquitectura ajustada para el MS3
 
 ## Descripción
 
