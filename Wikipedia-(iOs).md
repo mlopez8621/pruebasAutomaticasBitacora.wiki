@@ -70,6 +70,10 @@ Sin presupuesto.
 - Guardar un lugar
 - Ir al artículo de un lugar
 
+## Diagrama de flujo de la aplicación
+
+![Diagrama de flujo](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/diagramas-wikipedia-ios/diagrama-interaccion-wikipedia-ios.svg)
+
 # Tipos y niveles de pruebas a realizar
 
 - Pruebas unitarias
