@@ -79,6 +79,8 @@ Sin presupuesto.
 - Buscar un producto
 - Agregar un producto al carrito
 
+## Diagrama de flujo de la aplicación
+
 ![Diagrama de flujo de la aplicación](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/imagesBitacora/MapaPrestashop.png)
 
 # Tipos y niveles de pruebas a realizar
