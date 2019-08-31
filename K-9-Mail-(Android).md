@@ -136,6 +136,11 @@ Sin presupuesto.
 - Responder un correo recibido.
 - Eliminar correo.
 
+## Diagrama de flujo de la aplicación
+
+![Flujo K-9 Mail](https://github.com/mlopez8621/pruebasAutomaticasBitacora/blob/master/imagesBitacora/Flujo%20K-9%20Mail.png)
+
+
 # Tipos y niveles de pruebas a realizar
 
 - Pruebas unitarias
