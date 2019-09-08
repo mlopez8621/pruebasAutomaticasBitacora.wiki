@@ -56,3 +56,7 @@
     - Ajuste de la arquitectura.
       - Ajuste del diagrama de componentes.
       - Ajuste el diagrama de despliegue.
+    - Definición de la tecnología a usar.
+      - Back-end : Python
+      - Front-end : Angular
+
