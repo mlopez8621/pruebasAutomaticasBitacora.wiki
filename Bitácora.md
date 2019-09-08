@@ -47,3 +47,12 @@
         teníamos un gran problema con nuestra arquitectura. Ya que, al tener un patrón de pipeline, las pruebas 
         generarían dependencia entre ellas para ser ejecutadas y podría llegar a generar tiempos muertos debido a 
         la necesidad de las correcciones de los desarrolladores.
+
+# Sprint 2
+
+## Micro Sprint 1
+
+* **[Inicio, 07/09/2019]** 
+    - Ajuste de la arquitectura.
+      - Ajuste del diagrama de componentes.
+      - Ajuste el diagrama de despliegue.
