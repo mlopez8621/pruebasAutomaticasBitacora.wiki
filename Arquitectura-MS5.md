@@ -14,4 +14,4 @@ Por otra parte, agregamos un componente con simuladores para web y Android que s
 
 ### Diagrama de despliegue
 
-![Diagrama de despliegue](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/despliegue.png)
+![Diagrama de despliegue](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/despliegue_ms5.png)
