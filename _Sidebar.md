@@ -11,6 +11,7 @@
 * [Wikipedia-(iOS)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
 
 # Sprint 2
+### Arquitectura
 ### Aplicaciones
 
 * **K-9 Mail - (Android)**
