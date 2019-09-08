@@ -1,4 +1,4 @@
-# Arquitectura ajustada para el MS5
+# Arquitectura ajustada para el S2 - MS1
 
 ## Descripción
 
