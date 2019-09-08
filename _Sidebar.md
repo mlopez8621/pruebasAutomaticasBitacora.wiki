@@ -26,7 +26,7 @@
 * [Wikipedia - (Android)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
   * Pruebas
     * E2E
-    * Random Test
+    * [Random Test](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Random-test-en-Wikipedia-(Android))
 
 # Sprint 3
 
