@@ -1,8 +1,10 @@
-# Arquitectura ajustada para el MS3
+# Arquitectura ajustada para el MS5
 
 ## Descripción
 
-El patrón pipeline propuesto en el micro-sprint pasado generaba dependencias innecesarias sobre las pruebas, llevando a que pudiesen ocurrir tiempos muertos en las pruebas, pues obligaba que las primeras fases (pruebas unitarias) fuesen correctas para poder seguir adelante. Por tanto, decidimos optar un estilo de arquitectura micro-servicios que permita que las pruebas se ejecuten de manera independiente. Además, agregamos una cola de mensajes para poder recibir y administrar peticiones de manera asíncrona. De igual manera, teniendo en cuenta la necesidad de almacenar y visualizar los resultados de las pruebas ejecutadas decidimos agregar una base de datos y un tablero de control.
+El diagrama de componentes anterior contaba con un API Gateway para todos los componentes de pruebas lo que generaba dudas en el método de envío de mensajes desde la cola a cada uno. Para solucionarlo decidimos que cada componente de pruebas expusiera un servicio a la cola por el cual se suscribiría y recibiría las peticiones de pruebas.
+
+Por otra parte, agregamos un componente con simuladores para web y Android que serán donde finalmente se realice la ejecución de las pruebas. Los resultados de estas pruebas estarán almacenadas en el componente de persistencia y el portal web tendrá acceso para visualizar los resultados.
 
 ### Diagrama de componentes
 
