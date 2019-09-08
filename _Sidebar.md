@@ -21,7 +21,6 @@
   * Pruebas
     * E2E
 
-### Pruebas
 # Sprint 3
 
 
