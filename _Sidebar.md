@@ -8,7 +8,7 @@
 ### Aplicaciones
 * [K-9-Mail-(Android)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/K-9-Mail-(Android))
 * [Prestashop-(Web)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Prestashop-(Web))
-* [Wikipedia-(iOs)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
+* [Wikipedia-(iOS)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
 
 # Sprint 2
 ### Aplicaciones
