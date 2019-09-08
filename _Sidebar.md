@@ -10,9 +10,9 @@
 * [Prestashop-(Web)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Prestashop-(Web))
 * [Wikipedia-(iOs)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
 
-### Pruebas
-
 # Sprint 2
+### Aplicaciones
+### Pruebas
 # Sprint 3
 
 
