@@ -6,7 +6,7 @@ El patrón pipeline propuesto en el micro-sprint pasado generaba dependencias in
 
 ### Diagrama de componentes
 
-![Diagrama de componentes](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/arquitectura-ms5.png.png)
+![Diagrama de componentes](https://raw.githubusercontent.com/mlopez8621/pruebasAutomaticasBitacora/master/arquitectura/arquitectura-ms5.png)
 
 ## Despliegue
 
