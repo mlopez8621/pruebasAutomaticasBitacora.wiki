@@ -23,7 +23,7 @@
 * **Prestashop - (Web)**
   * Pruebas
     * E2E
-* [Wikipedia - (Android)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia-(iOs))
+* [Wikipedia - (Android)](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Wikipedia---(Android))
   * Pruebas
     * E2E
     * [Random Test](https://github.com/mlopez8621/pruebasAutomaticasBitacora/wiki/Random-test-en-Wikipedia-(Android))
