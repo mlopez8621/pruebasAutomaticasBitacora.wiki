@@ -60,3 +60,13 @@
       - Back-end : Python
       - Front-end : Angular
 
+
+## Micro Sprint 2
+
+* Decidimos implementar la cola de mensajes utilizando RabbitMQ
+
+## Micro Sprint 3
+
+* Pensamos utilizar [docker-android](https://github.com/budtmo/docker-android) para poder desplegar emuladores de android y efectuar pruebas sobre estos. Sin embargo, no pudimos hacer uso de esto ya que desplegarlo en máquinas virtuales no fue posible, al parecer por la necesidad de gpu.
+
+
